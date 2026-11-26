@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Pricing Cards</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style3.css">
+
+    <!-- JavaScript Connection -->
+    <script src="script3.js" defer></script>
+</head>
+
+<body>
+
+    <main class="pricing-section">
+
+        <!-- Heading -->
+        <div class="heading">
+            <h1>Choose Your Plan</h1>
+
+            <p>
+                Select the perfect plan for your business.
+            </p>
+        </div>
+
+
+        <!-- Billing Toggle -->
+        <div class="billing">
+
+            <span>Monthly</span>
+
+            <label class="switch">
+                <input type="checkbox" id="billing-toggle">
+
+                <span class="slider"></span>
+            </label>
+
+            <span>Yearly</span>
+
+            <span class="save-badge">Save 17%</span>
+
+        </div>
+
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+
+            <!-- BASIC PLAN -->
+            <div class="pricing-card">
+
+                <h2>Basic</h2>
+
+                <p class="description">
+                    Perfect for beginners.
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+
+                    <span class="amount"
+                          data-monthly="499"
+                          data-yearly="4990">
+                        499
+                    </span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ 5 Projects</li>
+                    <li>✔ Basic Support</li>
+                    <li>✔ 5 GB Storage</li>
+                    <li>✔ Basic Analytics</li>
+                </ul>
+
+                <a href="#contact" class="plan-btn">
+                    Get Started
+                </a>
+
+            </div>
+
+
+            <!-- PROFESSIONAL PLAN -->
+            <div class="pricing-card popular">
+
+                <div class="ribbon">
+                    POPULAR
+                </div>
+
+                <h2>Professional</h2>
+
+                <p class="description">
+                    Perfect for growing businesses.
+                </p>
+
+                <div class="price">
+
+                    <span class="currency">₹</span>
+
+                    <span class="amount"
+                          data-monthly="999"
+                          data-yearly="9990">
+                        999
+                    </span>
+
+                    <span class="period">/month</span>
+
+                </div>
+
+                <ul>
+                    <li>✔ 20 Projects</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ 50 GB Storage</li>
+                    <li>✔ Advanced Analytics</li>
+                </ul>
+
+                <a href="#contact" class="plan-btn">
+                    Get Started
+                </a>
+
+            </div>
+
+
+            <!-- ENTERPRISE PLAN -->
+            <div class="pricing-card best-value">
+
+                <div class="ribbon">
+                    BEST VALUE
+                </div>
+
+                <h2>Enterprise</h2>
+
+                <p class="description">
+                    Perfect for large teams.
+                </p>
+
+                <div class="price">
+
+                    <span class="currency">₹</span>
+
+                    <span class="amount"
+                          data-monthly="1999"
+                          data-yearly="19990">
+                        1999
+                    </span>
+
+                    <span class="period">/month</span>
+
+                </div>
+
+                <ul>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ 200 GB Storage</li>
+                    <li>✔ Premium Analytics</li>
+                </ul>
+
+                <a href="#contact" class="plan-btn">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer id="contact">
+            <p>© 2026 My Pricing Website. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,338 @@
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.pricing-section {
+    min-height: 100vh;
+    padding: 60px 5%;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h1 {
+    font-size: 36px;
+    color: #14213d;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* =========================
+   BILLING TOGGLE
+========================= */
+
+.billing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    background: #cbd5e1;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 4px;
+    bottom: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+.switch input:checked + .slider {
+    background: #2563eb;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(27px);
+}
+
+.switch input:focus-visible + .slider {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+.save-badge {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   PRICING CONTAINER
+========================= */
+
+.pricing-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================
+   PRICING CARD
+========================= */
+
+.pricing-card {
+    position: relative;
+
+    background: white;
+
+    padding: 35px 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* Hover Effect */
+
+.pricing-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+
+/* Popular Card */
+
+.popular {
+    border: 2px solid #2563eb;
+}
+
+
+/* Card Heading */
+
+.pricing-card h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   PRICE
+========================= */
+
+.price {
+    margin-bottom: 30px;
+    color: #2563eb;
+}
+
+.currency {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.amount {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.period {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.pricing-card li {
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.plan-btn {
+    display: block;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 13px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: background 0.3s;
+}
+
+.plan-btn:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================
+   RIBBON BADGE
+========================= */
+
+.ribbon {
+    position: absolute;
+
+    top: 18px;
+    right: -35px;
+
+    width: 140px;
+
+    padding: 7px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    transform: rotate(45deg);
+}
+
+.best-value .ribbon {
+    background: #16a34a;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .pricing-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .pricing-section {
+        padding: 40px 5%;
+    }
+
+    .heading h1 {
+        font-size: 28px;
+    }
+
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .billing {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .pricing-card {
+        padding: 30px 20px;
+    }
+
+}
